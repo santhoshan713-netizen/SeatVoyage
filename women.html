@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Women’s safety | SeatVoyage</title>
+<meta name="claude:search" content="Women’s safety page of a worldwide carpooling: how a women-only ride goes step by step, safety settings to switch on, what drivers must provide first, and emergency numbers.">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<script>/* first screen: once for each visit */try{if(!sessionStorage.getItem('sw-in'))document.documentElement.classList.add('first')}catch{}</script>
+</head>
+<body>
+<div id="intro" role="status" aria-label="SeatVoyage is loading"><div class="load"><p class="load-name">Seat<span>Voyage</span></p>
+  <svg viewBox="0 0 640 170" aria-hidden="true"><path class="way" d="M34 136C180 136 190 66 320 66S470 126 606 84"/><path class="done" pathLength="1" d="M34 136C180 136 190 66 320 66S470 126 606 84"/><circle class="a" cx="34" cy="136" r="9"/><circle class="b" cx="606" cy="84" r="9"/><g id="loadCar"><g transform="translate(-34 -38) scale(1.12)"><path d="M3 25V19q0-3 4-4l6-1 6-7q1-2 4-2h13q3 0 5 2l6 7 6 1q4 1 4 4v6z"/><path class="w" d="M18 14l4-5q1-1 3-1h4v6z"/><path class="w" d="M32 8h4q2 0 3 1l4 5H32z"/><circle cx="15" cy="26" r="5"/><circle cx="48" cy="26" r="5"/><circle class="w" cx="15" cy="26" r="2"/><circle class="w" cx="48" cy="26" r="2"/></g></g></svg>
+  <p class="load-line"><span data-i="loading">Loading</span><b id="loadNum">0%</b></p></div>
+  <div id="ask-role" class="roles" hidden><div class="pick-box">
+    <p class="load-name">Seat<span>Voyage</span></p>
+    <h2 id="roleQ" data-i="roleQ" tabindex="-1">How are you travelling today?</h2><p class="pick-sub" data-i="roleSub">Choose an option to continue. You can change it at any time.</p>
+    <p id="pickWomen" class="pick-women" hidden><i class="bi bi-shield-lock-fill" aria-hidden="true"></i><span data-i="pickWomen"></span></p>
+    <div class="pick-list">
+      <button type="button" data-role="rider"><span class="pick-ic"><i class="bi bi-person-walking" aria-hidden="true"></i></span><span class="pick-t"><b data-i="rider">Find a ride</b><em data-i="riderT">Join someone who is already going your way.</em></span><i class="bi bi-chevron-right pick-go" aria-hidden="true"></i></button>
+      <button type="button" data-role="driver"><span class="pick-ic"><i class="bi bi-car-front-fill" aria-hidden="true"></i></span><span class="pick-t"><b data-i="driving">Offer a ride</b><em data-i="drivingT">Got a free seat? Share your trip and find company.</em></span><i class="bi bi-chevron-right pick-go" aria-hidden="true"></i></button>
+      <button type="button" data-role="hang"><span class="pick-ic"><i class="bi bi-people-fill" aria-hidden="true"></i></span><span class="pick-t"><b data-i="hangR">Plan a hangout</b><em data-i="hangRT">Coffee, the beach, a game. Find people to join you.</em></span><i class="bi bi-chevron-right pick-go" aria-hidden="true"></i></button>
+    </div>
+    <p class="pick-foot"><span data-i="rf1">Free for everyone</span><span data-i="rf3">Available worldwide</span></p>
+  </div></div></div>
+<div id="pageBar" aria-hidden="true"></div>
+<a class="skip" href="#main" data-i="skip">Skip to main content</a>
+
+<header class="app-top">
+  <nav class="app-nav" aria-label="Main">
+    <a class="top-plus" href="offer.html" aria-label="New post"><i class="bi bi-plus-square" aria-hidden="true"></i></a>
+    <a class="navbar-brand" href="index.html">Seat<span>Voyage</span></a>
+    <div class="top-icons"><a href="activity.html" aria-label="Notifications"><i class="bi bi-heart" aria-hidden="true"></i><em class="dot nActDot" hidden></em></a></div>
+    <div class="app-links">
+      <a href="index.html" data-nav="index.html"><i class="bi bi-house-door" aria-hidden="true"></i><span data-i="homeNav">Home</span></a>
+      <a href="messages.html" data-nav="messages.html"><i class="bi bi-send" aria-hidden="true"></i><span data-i="messages">Messages</span><em id="nMsg" hidden></em></a>
+      <a href="explore.html" data-nav="explore.html"><i class="bi bi-search" aria-hidden="true"></i><span data-i="searchNav">Search</span></a>
+      <a href="profile.html" data-nav="profile.html" data-who="me"><span id="meNav" class="me-av"><i class="bi bi-person-circle" aria-hidden="true"></i></span><span data-i="profile">Profile</span></a>
+    </div>
+    <div class="side-end">
+      <a href="offer.html" class="btn-green new-post"><i class="bi bi-plus-lg" aria-hidden="true"></i><span data-i="newPost">New post</span></a>
+      <div class="side-mini"><a href="activity.html" data-nav="activity.html"><i class="bi bi-heart" aria-hidden="true"></i><span data-i="notif">Notifications</span><em id="nAct" hidden></em></a><a href="settings.html" data-nav="settings.html"><i class="bi bi-gear" aria-hidden="true"></i><span data-i="settings">Settings</span></a></div>
+      <div id="account"></div>
+      <p class="side-foot"><a href="about.html" data-i="aboutUs">About</a> · <a href="women.html" data-i="womenNav">Women’s safety</a> · <a href="women.html#sos" data-i="footSos">Emergency numbers</a><br>© 2026 SeatVoyage · <span data-i="ftBuilt">Made by</span> Radium Solutions</p>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="w-hero"><img src="images/safety.jpg" alt="A passenger in the back seat checking the trip on her phone"><div class="container-xl"><div>
+    <h1 data-i="wpTitle">Women meet only women</h1><p data-i="wpText">Men can’t see your posts, comments or profile, and they can’t follow or message you.</p>
+    <a id="findWomen" class="btn-green" href="join.html" data-i="wpFind">Sign up</a> <a class="btn-line on-navy" href="driver.html" data-i="womanDriver">Get verified</a></div></div></section>
+  <section><div class="container-xl"><h2 data-i="wpHow">How it works</h2>
+    <ol class="journey"><li><h3 data-i="h1">Sign up with your ID</h3><p data-i="h1t">We check every woman’s ID. Without it nobody gets into the women’s side.</p></li><li><h3 data-i="h2">Your posts stay private</h3><p data-i="h2t">Only checked women see them. People who aren’t logged in can’t see them either.</p></li><li><h3 data-i="h3">Talk first</h3><p data-i="h3t">Nobody can message you until you accept her follow request. Your phone number and email stay hidden. You can block or report at any time.</p></li><li><h3 data-i="h4">When you meet</h3><p data-i="h4t">Check the number plate and the person’s face. If something doesn’t match, don’t get in. Report it.</p></li><li><h3 data-i="h5">Live location</h3><p data-i="h5t">Your trip shows on a live map. Someone you trust can follow it until you arrive.</p></li></ol></div></section>
+  <section class="story"><div class="container-xl"><div class="row g-5">
+    <div class="col-lg-5"><h2 data-i="optTitle">Safety settings</h2><p data-i="optNote">You can change these at any time.</p></div><div class="col-lg-7"><div id="options" class="options"></div></div></div></div></section>
+  <section><div class="container-xl"><h2 data-i="reqTitle">How to get verified</h2><p class="lead" data-i="reqText">Send us these once. We check them and add a tick to your profile. For women the ID check is a must.</p>
+    <div class="reqs"><div><h3 data-i="allDrv">Everyone who drives</h3><ul><li><i class="bi bi-check-lg" aria-hidden="true"></i><span data-i="q1">Passport or national ID, front and back</span></li><li><i class="bi bi-check-lg" aria-hidden="true"></i><span data-i="q2">Driving licence</span></li><li><i class="bi bi-check-lg" aria-hidden="true"></i><span data-i="q3">Photo, address and mobile number</span></li><li><i class="bi bi-check-lg" aria-hidden="true"></i><span data-i="q4">Number plate, registration and photos of the car</span></li></ul></div><div class="more"><h3 data-i="woDrv">Women</h3><ul><li><i class="bi bi-check-lg" aria-hidden="true"></i><span data-i="q5">ID that shows you are a woman</span></li><li><i class="bi bi-check-lg" aria-hidden="true"></i><span data-i="q6">Police clearance certificate, if you drive</span></li><li><i class="bi bi-check-lg" aria-hidden="true"></i><span data-i="q7">A new photo from time to time</span></li></ul></div></div>
+    </div></section>
+  <section class="sos" id="sos"><div class="container-xl"><div><h2 data-i="sosTitle">In an emergency</h2><p data-i="sosText">Call the emergency number first, then report it to us.</p></div>
+    <div><label for="sosLand" data-i="sosPick">Country</label><select id="sosLand"></select><ul id="sosList" aria-live="polite"></ul><p class="sample" data-i="sosCheck">Numbers can change. Check them locally when you arrive.</p></div></div></section>
+</main>
+
+<div id="toast" role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/text.js"></script>
+<script src="js/places.js"></script>
+<script src="js/world.js"></script>
+<script src="js/common.js"></script>
+<script src="js/data.js"></script>
+<script src="js/social.js"></script>
+<script src="js/women.js"></script>
+</body>
+</html>

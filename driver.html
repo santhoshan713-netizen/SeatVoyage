@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register as a driver | SeatVoyage</title>
+<meta name="claude:search" content="Driver registration page of a worldwide carpooling: a four-step form for personal details, ID and licence, vehicle details and photos, then a review. Nothing is sent or stored.">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<script>/* first screen: once for each visit */try{if(!sessionStorage.getItem('sw-in'))document.documentElement.classList.add('first')}catch{}</script>
+</head>
+<body>
+<div id="intro" role="status" aria-label="SeatVoyage is loading"><div class="load"><p class="load-name">Seat<span>Voyage</span></p>
+  <svg viewBox="0 0 640 170" aria-hidden="true"><path class="way" d="M34 136C180 136 190 66 320 66S470 126 606 84"/><path class="done" pathLength="1" d="M34 136C180 136 190 66 320 66S470 126 606 84"/><circle class="a" cx="34" cy="136" r="9"/><circle class="b" cx="606" cy="84" r="9"/><g id="loadCar"><g transform="translate(-34 -38) scale(1.12)"><path d="M3 25V19q0-3 4-4l6-1 6-7q1-2 4-2h13q3 0 5 2l6 7 6 1q4 1 4 4v6z"/><path class="w" d="M18 14l4-5q1-1 3-1h4v6z"/><path class="w" d="M32 8h4q2 0 3 1l4 5H32z"/><circle cx="15" cy="26" r="5"/><circle cx="48" cy="26" r="5"/><circle class="w" cx="15" cy="26" r="2"/><circle class="w" cx="48" cy="26" r="2"/></g></g></svg>
+  <p class="load-line"><span data-i="loading">Loading</span><b id="loadNum">0%</b></p></div>
+  <div id="ask-role" class="roles" hidden><div class="pick-box">
+    <p class="load-name">Seat<span>Voyage</span></p>
+    <h2 id="roleQ" data-i="roleQ" tabindex="-1">How are you travelling today?</h2><p class="pick-sub" data-i="roleSub">Choose an option to continue. You can change it at any time.</p>
+    <p id="pickWomen" class="pick-women" hidden><i class="bi bi-shield-lock-fill" aria-hidden="true"></i><span data-i="pickWomen"></span></p>
+    <div class="pick-list">
+      <button type="button" data-role="rider"><span class="pick-ic"><i class="bi bi-person-walking" aria-hidden="true"></i></span><span class="pick-t"><b data-i="rider">Find a ride</b><em data-i="riderT">Join someone who is already going your way.</em></span><i class="bi bi-chevron-right pick-go" aria-hidden="true"></i></button>
+      <button type="button" data-role="driver"><span class="pick-ic"><i class="bi bi-car-front-fill" aria-hidden="true"></i></span><span class="pick-t"><b data-i="driving">Offer a ride</b><em data-i="drivingT">Got a free seat? Share your trip and find company.</em></span><i class="bi bi-chevron-right pick-go" aria-hidden="true"></i></button>
+      <button type="button" data-role="hang"><span class="pick-ic"><i class="bi bi-people-fill" aria-hidden="true"></i></span><span class="pick-t"><b data-i="hangR">Plan a hangout</b><em data-i="hangRT">Coffee, the beach, a game. Find people to join you.</em></span><i class="bi bi-chevron-right pick-go" aria-hidden="true"></i></button>
+    </div>
+    <p class="pick-foot"><span data-i="rf1">Free for everyone</span><span data-i="rf3">Available worldwide</span></p>
+  </div></div></div>
+<div id="pageBar" aria-hidden="true"></div>
+<a class="skip" href="#main" data-i="skip">Skip to main content</a>
+
+<header class="app-top">
+  <nav class="app-nav" aria-label="Main">
+    <a class="top-plus" href="offer.html" aria-label="New post"><i class="bi bi-plus-square" aria-hidden="true"></i></a>
+    <a class="navbar-brand" href="index.html">Seat<span>Voyage</span></a>
+    <div class="top-icons"><a href="activity.html" aria-label="Notifications"><i class="bi bi-heart" aria-hidden="true"></i><em class="dot nActDot" hidden></em></a></div>
+    <div class="app-links">
+      <a href="index.html" data-nav="index.html"><i class="bi bi-house-door" aria-hidden="true"></i><span data-i="homeNav">Home</span></a>
+      <a href="messages.html" data-nav="messages.html"><i class="bi bi-send" aria-hidden="true"></i><span data-i="messages">Messages</span><em id="nMsg" hidden></em></a>
+      <a href="explore.html" data-nav="explore.html"><i class="bi bi-search" aria-hidden="true"></i><span data-i="searchNav">Search</span></a>
+      <a href="profile.html" data-nav="profile.html" data-who="me"><span id="meNav" class="me-av"><i class="bi bi-person-circle" aria-hidden="true"></i></span><span data-i="profile">Profile</span></a>
+    </div>
+    <div class="side-end">
+      <a href="offer.html" class="btn-green new-post"><i class="bi bi-plus-lg" aria-hidden="true"></i><span data-i="newPost">New post</span></a>
+      <div class="side-mini"><a href="activity.html" data-nav="activity.html"><i class="bi bi-heart" aria-hidden="true"></i><span data-i="notif">Notifications</span><em id="nAct" hidden></em></a><a href="settings.html" data-nav="settings.html"><i class="bi bi-gear" aria-hidden="true"></i><span data-i="settings">Settings</span></a></div>
+      <div id="account"></div>
+      <p class="side-foot"><a href="about.html" data-i="aboutUs">About</a> · <a href="women.html" data-i="womenNav">Women’s safety</a> · <a href="women.html#sos" data-i="footSos">Emergency numbers</a><br>© 2026 SeatVoyage · <span data-i="ftBuilt">Made by</span> Radium Solutions</p>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="page-head"><div class="container-xl"><h1 data-i="regTitle">Get verified</h1><p data-i="regText">Send your documents once. We’ll check them and add a tick to your profile.</p></div></section>
+  <section class="reg">
+    <div class="container-xl">
+      <ol id="steps" class="steps"><li data-i="st1">Your details</li><li data-i="st2">ID and licence</li><li data-i="st3">Your vehicle</li><li data-i="st4">Check and send</li></ol>
+      <form id="reg" novalidate autocomplete="off">
+        <p class="demo-note" data-i="demoNote">Only our team sees your documents. They are never shown on your profile.</p>
+        <fieldset data-step="0"><legend data-i="st1">Your details</legend>
+          <div class="field"><label for="fullName" data-i="fName">Full name</label><input id="fullName" type="text" aria-describedby="fullName-e"><p class="err" id="fullName-e"></p></div>
+          <div class="field"><label for="mobile" data-i="fMobile">Mobile number</label><small id="mobile-h" data-i="hMobile">With the country code, like +94 77 123 4567</small><input id="mobile" type="tel" inputmode="tel" aria-describedby="mobile-h mobile-e"><p class="err" id="mobile-e"></p></div>
+          <div class="field"><label for="address" data-i="fAddress">Home address</label><input id="address" type="text" aria-describedby="address-e"><p class="err" id="address-e"></p></div>
+          <div class="field"><label for="town" data-i="fTown">Town</label><input id="town" type="text" aria-describedby="town-e"><p class="err" id="town-e"></p></div>
+          <div class="field up"><label for="facePhoto"><i class="bi bi-upload" aria-hidden="true"></i><span><b data-i="fFace">Your photo</b><em data-i="chooseFile">Choose a photo</em></span></label><input id="facePhoto" type="file" accept="image/*"  aria-describedby="facePhoto-e"><p class="err" id="facePhoto-e"></p></div>
+        </fieldset>
+        <fieldset data-step="1" hidden><legend data-i="st2">ID and licence</legend>
+          <div class="field"><label for="nic" data-i="fNic">Passport or national ID number</label><small id="nic-h" data-i="hNic">As printed on it</small><input id="nic" type="text" aria-describedby="nic-h nic-e"><p class="err" id="nic-e"></p></div>
+          <div class="field up"><label for="nicFront"><i class="bi bi-upload" aria-hidden="true"></i><span><b data-i="fNicFront">ID, front</b><em data-i="chooseFile">Choose a photo</em></span></label><input id="nicFront" type="file" accept="image/*"  aria-describedby="nicFront-e"><p class="err" id="nicFront-e"></p></div>
+          <div class="field up"><label for="nicBack"><i class="bi bi-upload" aria-hidden="true"></i><span><b data-i="fNicBack">ID, back</b><em data-i="chooseFile">Choose a photo</em></span></label><input id="nicBack" type="file" accept="image/*"  aria-describedby="nicBack-e"><p class="err" id="nicBack-e"></p></div>
+          <div class="field"><label for="licenceNo" data-i="fLic">Driving licence number</label><input id="licenceNo" type="text" aria-describedby="licenceNo-e"><p class="err" id="licenceNo-e"></p></div>
+          <div class="field up"><label for="licencePhoto"><i class="bi bi-upload" aria-hidden="true"></i><span><b data-i="fLicPhoto">Driving licence photo</b><em data-i="chooseFile">Choose a photo</em></span></label><input id="licencePhoto" type="file" accept="image/*"  aria-describedby="licencePhoto-e"><p class="err" id="licencePhoto-e"></p></div>
+          <div class="field wide"><label class="switch"><input id="womanDrv" type="checkbox" role="switch"><span data-i="fWoman">I’m a woman</span></label></div>
+          <div class="wide" id="clearBox" hidden><div class="field up"><label for="clearance"><i class="bi bi-upload" aria-hidden="true"></i><span><b data-i="fClear">Police clearance certificate</b><em data-i="chooseFile">Choose a photo</em></span></label><input id="clearance" type="file" accept="image/*"  aria-describedby="clearance-e"><p class="err" id="clearance-e"></p></div></div>
+        </fieldset>
+        <fieldset data-step="2" hidden><legend data-i="st3">Your vehicle</legend>
+          <div class="field wide"><span class="lab" id="vt" data-i="fType">Vehicle type</span><div id="typeList" class="types" role="radiogroup" aria-labelledby="vt"></div><p class="err" id="type-e"></p></div>
+          <div class="field"><label for="model" data-i="fModel">Make, model and colour</label><input id="model" type="text" aria-describedby="model-e"><p class="err" id="model-e"></p></div>
+          <div class="field"><label for="plate" data-i="fPlate">Number plate</label><small id="plate-h" data-i="hPlate">Like CAB-1234</small><input id="plate" type="text" aria-describedby="plate-h plate-e"><p class="err" id="plate-e"></p></div>
+          <div class="field"><label for="book" data-i="fBook">Vehicle registration number</label><input id="book" type="text" aria-describedby="book-e"><p class="err" id="book-e"></p></div>
+          <div class="field"><label for="empty" data-i="fSeats">Passenger seats</label><input id="empty" type="number" min="1" max="8" inputmode="numeric" aria-describedby="empty-e"><p class="err" id="empty-e"></p></div>
+          <div class="field up"><label for="carPhotos"><i class="bi bi-upload" aria-hidden="true"></i><span><b data-i="fCar">Photos of the vehicle: front, back and inside</b><em data-i="chooseFile">Choose a photo</em></span></label><input id="carPhotos" type="file" accept="image/*" multiple aria-describedby="carPhotos-e"><p class="err" id="carPhotos-e"></p></div>
+        </fieldset>
+        <fieldset data-step="3" hidden><legend data-i="st4">Check and send</legend><dl id="review" class="review"></dl></fieldset>
+        <div class="form-nav"><button type="button" id="back" class="btn-line" data-i="back">Back</button><button type="submit" id="next" class="btn-green"></button></div>
+      </form>
+      <div id="done" class="done" hidden tabindex="-1">
+        <p class="badge-wait" data-i="pending">Being checked</p>
+        <h2 data-i="doneTitle">Thanks, we have your details</h2>
+        <p data-i="doneText">We’ll tell you when the tick is on your profile. You can already post trips.</p>
+        <a class="btn-green" href="offer.html" data-i="postTrip">Post a trip</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="toast" role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/text.js"></script>
+<script src="js/places.js"></script>
+<script src="js/world.js"></script>
+<script src="js/common.js"></script>
+<script src="js/data.js"></script>
+<script src="js/social.js"></script>
+<script src="js/driver.js"></script>
+</body>
+</html>
